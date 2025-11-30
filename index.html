@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Бизнес-ланчи от LunchBox</title>
+
+    <!-- Подключаем Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      /* Hero section */
+      .hero {
+        background: linear-gradient(to right, #4caf50, #81c784);
+        color: white;
+        padding: 100px 0;
+        text-align: center;
+      }
+
+      .hero img {
+        max-width: 250px;
+      }
+
+      /* Преимущества */
+      .features i {
+        font-size: 40px;
+        color: #4caf50;
+        margin-bottom: 15px;
+      }
+
+      /* CTA */
+      .cta {
+        background: #f1f8e9;
+        padding: 60px 0;
+        text-align: center;
+      }
+
+      /* Footer / Контакты */
+      footer {
+        background: #4caf50;
+        color: white;
+        padding: 40px 0;
+      }
+
+      footer a {
+        color: #fff;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Навбар -->
+    <nav class="navbar navbar-expand-lg bg-light shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-success" href="#">LunchBox</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Преимущества</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#cta">Собрать ланч</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacts">Контакты</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="display-4 fw-bold mb-4">Вкусные бизнес-ланчи с доставкой</h1>
+        <p class="lead mb-5">
+          Мы готовим и доставляем свежие обеды в офис — быстро, удобно и вкусно!
+        </p>
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png"
+          alt="Ланч"
+        />
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="features" class="features py-5">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Почему выбирают нас</h2>
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-egg-fried"></i>
+            <h5>Свежие блюда</h5>
+            <p>Каждый день мы готовим из свежих продуктов.</p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-clock-history"></i>
+            <h5>Быстрая доставка</h5>
+            <p>Доставим в офис за 30-45 минут после заказа.</p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-wallet2"></i>
+            <h5>Доступные цены</h5>
+            <p>От 250 ₽ за полноценный обед из 3 блюд.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section id="cta" class="cta">
+      <div class="container">
+        <h2 class="fw-bold mb-3">Собери свой идеальный ланч прямо сейчас!</h2>
+        <p class="mb-4">
+          Выбери блюда на свой вкус и оформи доставку за пару минут.
+        </p>
+        <a href="index.html" class="btn btn-success btn-lg"
+          >Перейти к конструктору</a
+        >
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <footer id="contacts">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 mb-3">
+            <h4 class="fw-bold">Свяжитесь с нами</h4>
+            <p><b>Телефон:</b> +7 (495) 123-45-67</p>
+            <p><b>Email:</b> info@lunchbox.ru</p>
+            <p><b>Адрес:</b> Москва, ул. Еды, 7</p>
+          </div>
+          <div class="col-md-6">
+            <form>
+              <div class="mb-3">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Ваше имя"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Ваш Email"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <textarea
+                  class="form-control"
+                  rows="3"
+                  placeholder="Ваше сообщение"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-light text-success">
+                Отправить
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  </body>
+</html>
